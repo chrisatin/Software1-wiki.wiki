@@ -1,7 +1,5 @@
 # Wiki de Ingeniería de Software I
 
-¡Bienvenido a la wiki del curso de Ingeniería de Software I de la Universidad Industrial de Santander!.
-
 Este espacio consolida el material de estudio sobre los fundamentos, modelos y procesos del desarrollo de software.
 
 ## Propósito de la Asignatura
