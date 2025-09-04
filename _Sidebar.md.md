@@ -7,11 +7,11 @@
 ### Modelos de Desarrollo
 
 * [Modelo en Cascada](Cascada)
-* [Modelo de Prototipos](modelos/prototipos)
-* [Modelo RAD](modelos/rad)
-* [Modelo Evolutivo](modelos/evolutivo)
-* [Modelo en Espiral](modelos/espiral)
-* [Modelo en V](modelos/v-model)
+* [Modelo de Prototipos](Prototipos)
+* [Modelo RAD](RAD)
+* [Modelo Evolutivo](Evolutivo)
+* [Modelo en Espiral](Espiral)
+* [Modelo en V](V-Model)
 
 ---
 * [Info del Docente](Docente)
