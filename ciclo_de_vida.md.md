@@ -11,11 +11,11 @@ El siguiente gráfico ilustra las discrepancias comunes entre la necesidad del c
 
 ## Modelos Principales
 
-* **[Modelo Lineal Secuencial (Cascada)](modelos/cascada)**
-* **[Modelo de Prototipos](modelos/prototipos)**
-* **[Modelo de Desarrollo Rápido de Aplicaciones (DRA/RAD)](modelos/rad)**
-* **[Modelo Evolutivo](modelos/evolutivo)**
-* **[Modelo en Espiral](modelos/espiral)**
-* **[Modelo en V](modelos/v-model)**
+* **[Modelo Lineal Secuencial (Cascada)](Cascada)**
+* **[Modelo de Prototipos](Prototipos)**
+* **[Modelo de Desarrollo Rápido de Aplicaciones (DRA/RAD)](RAD)**
+* **[Modelo Evolutivo](Evolutivo)**
+* **[Modelo en Espiral](Espiral)**
+* **[Modelo en V](V-Model)**
 
 [Volver a la página principal](Home) 
