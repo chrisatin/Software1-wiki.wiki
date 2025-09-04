@@ -14,4 +14,4 @@
 * [Modelo en V](modelos/v-model)
 
 ---
-* [Info del Instructor](instructor)
+* [Info del Docente](Docente)
