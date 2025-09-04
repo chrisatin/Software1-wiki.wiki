@@ -6,7 +6,7 @@
 ---
 ### Modelos de Desarrollo
 
-* [Modelo en Cascada](modelos)
+* [Modelo en Cascada](Cascada)
 * [Modelo de Prototipos](modelos/prototipos)
 * [Modelo RAD](modelos/rad)
 * [Modelo Evolutivo](modelos/evolutivo)
