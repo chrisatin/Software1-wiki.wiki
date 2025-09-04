@@ -1,7 +1,7 @@
 ### Menú Principal
 
 * [Página de Inicio](Home)
-* [Ciclo de Vida del Software](ciclo_de_vida)
+* [Ciclo de Vida del Software](Ciclo de vida)
 
 ---
 ### Modelos de Desarrollo
