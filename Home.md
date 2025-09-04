@@ -12,7 +12,7 @@ El objetivo de este curso es:
 
 ## Contenido del Curso
 
-* **[1. Ciclo de Vida del Software](ciclo_de_vida.md)**
+* **[1. Ciclo de Vida del Software](CicloDeVida)**
     * Modelos de ciclo de vida del proceso software.
     * El software como producto y sus métricas.
 * **2. Requisitos**
